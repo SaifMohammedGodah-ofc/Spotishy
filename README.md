@@ -14,18 +14,18 @@ I wanted a music player for the files I already own: light on memory, quick to s
 info, styled the way I like, and happy to keep playing in the background. So I described it to an AI
 coding agent and built it by conversation.
 
-## ✨ What it does
+##  What it does
 
 | | |
 |---|---|
-| 🏠 **Home** | Liked songs, playlists, recently played albums, shuffled artist mixes |
-| 📚 **Library** | Songs, albums, artists, playlists, queue, likes, and search that ignores accents and works with Arabic |
-| ▶️ **Playback** | MP3, OGG, WAV, AIFF · gapless track changes · shuffle and repeat · resumes where you left off |
-| 🎤 **Lyrics** | From `.lrc` files or song tags · the current line is highlighted · click a line to jump to it |
-| 🌙 **Background** | Tray icon · Windows media controls and media keys · keeps the PC awake · optional start with Windows |
-| 🎨 **Your look** | 5 skins, 3 layouts including a mini player, colors pulled from cover art |
-| 🛠️ **Tweakable** | Skins and layouts are plain text files. Save one and the app updates at once |
-| 🔒 **Private** | No account, no ads, no internet requests in the app's code. Your music files are never modified |
+|  **Home** | Liked songs, playlists, recently played albums, shuffled artist mixes |
+|  **Library** | Songs, albums, artists, playlists, queue, likes, and search that ignores accents and works with Arabic |
+|  **Playback** | MP3, OGG, WAV, AIFF · gapless track changes · shuffle and repeat · resumes where you left off |
+|  **Lyrics** | From `.lrc` files or song tags · the current line is highlighted · click a line to jump to it |
+|  **Background** | Tray icon · Windows media controls and media keys · keeps the PC awake · optional start with Windows |
+|  **Your look** | 5 skins, 3 layouts including a mini player, colors pulled from cover art |
+|  **Tweakable** | Skins and layouts are plain text files. Save one and the app updates at once |
+|  **Private** | No account, no ads, no internet requests in the app's code. Your music files are never modified |
 
 ## 💸 Spotishy vs. paid streaming apps
 
@@ -45,7 +45,7 @@ Different tools for different jobs. If you own your music, here is where Spotish
 **Where paid apps still win:** millions of songs to discover, personal recommendations, phone apps and
 syncing between devices. Spotishy plays the music *you* have, on Windows.
 
-## ⚡ Performance
+##  Performance
 
 Measured on one Windows 11 PC with a generated library of **2,001 short silent MP3s with cover art**.
 Real libraries will differ.
@@ -69,7 +69,7 @@ Real libraries will differ.
 - Long lists only build the rows you can see.
 - Closing to the tray throws away the interface and the loaded covers.
 
-## 🧱 Tech stack
+##  Tech stack
 
 | Layer | Choice |
 |---|---|
@@ -93,7 +93,7 @@ flowchart LR
     E <--> H[Tray and Windows<br/>media controls]
 ```
 
-## 🤖 How it was vibe coded
+##  How it was vibe coded
 
 Built with **Claude Code** (Claude Sonnet 5.5). I set the goals and made the choices; the agent wrote
 the code, tested it and reported back.
@@ -118,19 +118,19 @@ the code, tested it and reported back.
 down from its own thread. A new lyrics button pushed the full-screen button off the smallest window.
 The nicer interface cost some extra memory. Each was tracked down, then fixed or reported plainly.
 
-## 📊 In numbers
+##  In numbers
 
 - About **9,300** lines of C# and XAML, plus about **1,700** lines of tests
 - **96** automated tests
 - **5** skins and **3** layouts
 - A **49 MB** installer that needs nothing else installed (64-bit Windows 10 version 2004 or later, or Windows 11)
 
-## 🗺️ Status
+##  Status
 
 This repository is the project showcase; the source code and installer are not published here.
 Ideas for later: equalizer, crossfade, tag editor, online lyrics search and a drag-and-drop layout editor.
 
-## 📄 Notes
+##  Notes
 
 - A personal, non-commercial project. The BASS audio library is free for non-commercial use only.
 - Spotishy is not affiliated with, endorsed by or connected to Spotify.
